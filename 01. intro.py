@@ -1,7 +1,7 @@
 """
 What is Programming?
 Programming means instructions which we give to our machine so that we can perform a task.
-Like Print "Hello World" means to give output on screen 
+Print "Hello World" means to display the text "Hello World" on the screen.
 
 1) Low Level/Machine Level Language: human cannot understand it easily, but machine can understand
 it easily
